@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>¡Hola, mi primera página web con Flask!</h1>
+        <p>Esto está corriendo en PythonAnywhere.</p>
+        <button onclick="document.body.style.backgroundColor='#222'">Modo oscuro</button>
+    </div>
+</body>
+</html>
